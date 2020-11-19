@@ -2,7 +2,7 @@
 
 For a better experience, use the [**Xmath**](https://github.com/MartinDbx/xmath-package) package.
 
-### BB Sets
+## BB Sets
 - **bbf** : \IF
 - **bbk** : \IK
 - **bbn** : \IN
@@ -13,5 +13,5 @@ For a better experience, use the [**Xmath**](https://github.com/MartinDbx/xmath-
 - **bbc** : \IC
 - **bbc** : \IS
 
-### Others
+## Others
 - **znz** : \ZnZ{$1}
