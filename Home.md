@@ -13,12 +13,12 @@ The aim of this project is to extend [**LaTeX Workshop**](https://github.com/Jam
 ----------------------------------------------------
 
 ## Table of content
-1. [Arrows](sections/arrows.md)
-2. [Environments](sections/environments.md)
-3. [Fonts](sections/fonts.md)
-4. [Operators](sections/operators.md)
-5. [Sets](sections/sets.md)
-6. [Text remplacement](sections/remplacement.md)
+1. [Arrows](https://github.com/MartinDbx/Lazy-LaTeX/wiki/arrows)
+2. [Environments](https://github.com/MartinDbx/Lazy-LaTeX/wiki/environments)
+3. [Fonts](https://github.com/MartinDbx/Lazy-LaTeX/wiki/fonts)
+4. [Operators](https://github.com/MartinDbx/Lazy-LaTeX/wiki/operators)
+5. [Sets](https://github.com/MartinDbx/Lazy-LaTeX/wiki/sets)
+6. [Text remplacement](https://github.com/MartinDbx/Lazy-LaTeX/wiki/remplacement)
 
 
 
