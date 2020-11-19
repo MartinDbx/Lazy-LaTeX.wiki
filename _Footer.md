@@ -1,1 +1,1 @@
-**Lazy LaTeX** by Martin Debaisieux.
+**Lazy LaTeX** by @MartinDbx
