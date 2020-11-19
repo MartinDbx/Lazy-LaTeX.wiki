@@ -1,6 +1,6 @@
-# Welcome to the Lazy LaTeX wiki!
+Welcome to the **Lazy LaTeX** wiki!
 
-## Table of Contents
+This wiki is the main source of documentation for developers working with the **Lazy LaTeX** project.
 
 
 
