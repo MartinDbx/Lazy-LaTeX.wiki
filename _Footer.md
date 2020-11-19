@@ -1,0 +1,1 @@
+**Lazy LaTeX** by Martin Debaisieux.
