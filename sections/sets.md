@@ -11,7 +11,7 @@ For a better experience, use the [**Xmath**](https://github.com/MartinDbx/xmath-
 - **bbq** : \IQ
 - **bbr** : \IR
 - **bbc** : \IC
-- **bbc** : \IS
+- **bbs** : \IS
 
 ## Others
 - **znz** : \ZnZ{$1}
