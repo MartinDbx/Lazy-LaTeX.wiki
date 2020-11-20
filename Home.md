@@ -12,7 +12,7 @@ The aim of this project is to extend [**LaTeX Workshop**](https://github.com/Jam
 
 ----------------------------------------------------
 
-## Table of content
+## Table of contents
 1. [Arrows](https://github.com/MartinDbx/Lazy-LaTeX/wiki/arrows)
 2. [Environments](https://github.com/MartinDbx/Lazy-LaTeX/wiki/environments)
 3. [Fonts](https://github.com/MartinDbx/Lazy-LaTeX/wiki/fonts)
